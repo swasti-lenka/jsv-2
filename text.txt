@@ -1,0 +1,3 @@
+hey this our first experiment !
+Install-Module PSReadLine -Force -SkipPublisherCheck
+Install-Module PSReadLine -Force -SkipPublisherCheck
